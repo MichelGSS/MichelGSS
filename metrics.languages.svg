@@ -81,14 +81,14 @@ svg.calendar text {
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="420.61684893070316" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="420.61684893070316" y="0" width="11.377925583464222" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="431.9947745141674" y="0" width="11.115890366838608" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="443.11066488100596" y="0" width="7.988202857343482" height="8" fill="#A97BFF"/>
-                    <rect mask="url(#languages-bar)" x="451.09886773834944" y="0" width="3.5667517505877226" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="454.6656194889372" y="0" width="2.9098087351910014" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="457.5754282241282" y="0" width="1.747949907641414" height="8" fill="#fcb32c"/>
-                    <rect mask="url(#languages-bar)" x="459.3233781317696" y="0" width="0.6766218682304085" height="8" fill="#F05138"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="420.61607570375276" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="420.61607570375276" y="0" width="11.377892668158239" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="431.99396837191097" y="0" width="11.116301788992603" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="443.1102701609036" y="0" width="7.988179748197673" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="451.09844990910125" y="0" width="3.5667414322986475" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="454.6651913413999" y="0" width="2.910243896794323" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="457.57543523819425" y="0" width="1.7479448509809854" height="8" fill="#fcb32c"/>
+                    <rect mask="url(#languages-bar)" x="459.3233800891752" y="0" width="0.6766199108247579" height="8" fill="#F05138"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -750,6 +750,7 @@ svg.calendar text {
                                     <rect class="day" x="0" y="4" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="0" y="19" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="0" y="34" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="49" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                 </g>
                             </g>
                             <g transform="translate(0, 144)">
