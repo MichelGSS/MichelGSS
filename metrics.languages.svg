@@ -81,14 +81,14 @@ svg.calendar text {
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="420.61607570375276" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="420.61607570375276" y="0" width="11.377892668158239" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="431.99396837191097" y="0" width="11.116301788992603" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="443.1102701609036" y="0" width="7.988179748197673" height="8" fill="#A97BFF"/>
-                    <rect mask="url(#languages-bar)" x="451.09844990910125" y="0" width="3.5667414322986475" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="454.6651913413999" y="0" width="2.910243896794323" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="457.57543523819425" y="0" width="1.7479448509809854" height="8" fill="#fcb32c"/>
-                    <rect mask="url(#languages-bar)" x="459.3233800891752" y="0" width="0.6766199108247579" height="8" fill="#F05138"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="420.3211546029709" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="420.3211546029709" y="0" width="11.318005633455972" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="431.6391602364269" y="0" width="11.27825350133302" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="442.91741373775994" y="0" width="7.9461343174891335" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="450.8635480552491" y="0" width="3.54796804656195" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="454.41151610181106" y="0" width="3.176680725744559" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="457.5881968275556" y="0" width="1.738744620586714" height="8" fill="#fcb32c"/>
+                    <rect mask="url(#languages-bar)" x="459.32694144814235" y="0" width="0.6730585518577141" height="8" fill="#F05138"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -101,7 +101,7 @@ svg.calendar text {
                             </div>
                             <small>
                                 <div>10.4 MB</div>
-                                <div>91.44%</div>
+                                <div>91.37%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -112,8 +112,8 @@ svg.calendar text {
                                 Python
                             </div>
                             <small>
-                                <div>275 kB</div>
-                                <div>2.42%</div>
+                                <div>281 kB</div>
+                                <div>2.45%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -125,7 +125,7 @@ svg.calendar text {
                             </div>
                             <small>
                                 <div>88.4 kB</div>
-                                <div>0.78%</div>
+                                <div>0.77%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -151,7 +151,7 @@ svg.calendar text {
                             </div>
                             <small>
                                 <div>282 kB</div>
-                                <div>2.47%</div>
+                                <div>2.46%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -163,7 +163,7 @@ svg.calendar text {
                             </div>
                             <small>
                                 <div>198 kB</div>
-                                <div>1.74%</div>
+                                <div>1.73%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -174,8 +174,8 @@ svg.calendar text {
                                 Shell
                             </div>
                             <small>
-                                <div>72.1 kB</div>
-                                <div>0.63%</div>
+                                <div>79.1 kB</div>
+                                <div>0.69%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -754,6 +754,9 @@ svg.calendar text {
                                     <rect class="day" x="0" y="64" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="0" y="79" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="0" y="94" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                </g>
+                                <g transform="translate(780, 0)">
+                                    <rect class="day" x="0" y="4" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                 </g>
                             </g>
                             <g transform="translate(0, 144)">
